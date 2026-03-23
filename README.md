@@ -123,4 +123,4 @@ This produces platform-specific installers in the `dist/` folder using [electron
 
 ## License
 
-This project does not currently specify a license. Contact the repository owner for usage terms.
+This project is licensed under the [MIT License](LICENSE).
